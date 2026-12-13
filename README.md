@@ -5,7 +5,7 @@
 Зафіксовано:
 
 - коміт корпусу `736055ecb1cecf8a1a739a04ae59545ebcbd44fd`;
-- коміт каркаса `f9231461bf508e58112e390b3284aa854b1135b7`;
+- коміт каркаса `19efb0127dc0829e390e164e9a661e62ed630a57`;
 - редакція КК `2341-14` (реєстраційний номер `2341-III`, dokid `82054`) від 2026-11-28, 566 статей;
 - картка [zakon.rada.gov.ua/laws/show/2341-14](https://zakon.rada.gov.ua/laws/show/2341-14), текст `d82054.htm`;
 - SHA-256 файлу `acts/2341-14/source.htm`: `eb134ee0ddcfbbf2c7dc6dbfc50c2d7ab06377df36506bbe954c23a2fa3d8d61`.
