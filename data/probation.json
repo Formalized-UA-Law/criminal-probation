@@ -1,0 +1,3766 @@
+{
+  "corpusCommit": "736055ecb1cecf8a1a739a04ae59545ebcbd44fd",
+  "skeletonCommit": "f9231461bf508e58112e390b3284aa854b1135b7",
+  "nreg": "2341-14",
+  "editionDate": "2026-11-28",
+  "sourceSha256": "eb134ee0ddcfbbf2c7dc6dbfc50c2d7ab06377df36506bbe954c23a2fa3d8d61",
+  "textSha256": "7899a8058e4ba6260fa2ac53ef6c291c8292073f235f9742652704da37cb5894",
+  "articleCount": 566,
+  "records": [
+    {
+      "article": "59-1",
+      "key": [
+        59,
+        1
+      ],
+      "code": 590100,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 1,
+      "line": 1452,
+      "kind": "range",
+      "role": "rule",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти",
+      "low": {
+        "num": 1,
+        "den": 1,
+        "unit": "year"
+      },
+      "lowPhrase": "одного"
+    },
+    {
+      "article": "101",
+      "key": [
+        101
+      ],
+      "code": 1010000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 2985,
+      "kind": "range",
+      "role": "rule",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох",
+      "low": {
+        "num": 1,
+        "den": 1,
+        "unit": "year"
+      },
+      "lowPhrase": "одного"
+    },
+    {
+      "article": "124",
+      "key": [
+        124
+      ],
+      "code": 1240000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 3660,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "125",
+      "key": [
+        125
+      ],
+      "code": 1250000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 3678,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "126",
+      "key": [
+        126
+      ],
+      "code": 1260000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 3696,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "126-1",
+      "key": [
+        126,
+        1
+      ],
+      "code": 1260100,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 3708,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "129",
+      "key": [
+        129
+      ],
+      "code": 1290000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 3762,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "130",
+      "key": [
+        130
+      ],
+      "code": 1300000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 3780,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "132",
+      "key": [
+        132
+      ],
+      "code": 1320000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 3825,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "133",
+      "key": [
+        133
+      ],
+      "code": 1330000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 3837,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "136",
+      "key": [
+        136
+      ],
+      "code": 1360000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 3918,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "139",
+      "key": [
+        139
+      ],
+      "code": 1390000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 3969,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "144",
+      "key": [
+        144
+      ],
+      "code": 1440000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4068,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "150",
+      "key": [
+        150
+      ],
+      "code": 1500000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4206,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "151",
+      "key": [
+        151
+      ],
+      "code": 1510000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4254,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "151-2",
+      "key": [
+        151,
+        2
+      ],
+      "code": 1510200,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4275,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "154",
+      "key": [
+        154
+      ],
+      "code": 1540000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4386,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "154",
+      "key": [
+        154
+      ],
+      "code": 1540000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 4392,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "159-1",
+      "key": [
+        159,
+        1
+      ],
+      "code": 1590100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4644,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "159-1",
+      "key": [
+        159,
+        1
+      ],
+      "code": 1590100,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 4650,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "159-1",
+      "key": [
+        159,
+        1
+      ],
+      "code": 1590100,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 4656,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "163",
+      "key": [
+        163
+      ],
+      "code": 1630000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4758,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "164",
+      "key": [
+        164
+      ],
+      "code": 1640000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4776,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "164",
+      "key": [
+        164
+      ],
+      "code": 1640000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 4782,
+      "kind": "range",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох",
+      "low": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "lowPhrase": "двох"
+    },
+    {
+      "article": "165",
+      "key": [
+        165
+      ],
+      "code": 1650000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4797,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "165",
+      "key": [
+        165
+      ],
+      "code": 1650000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 4803,
+      "kind": "range",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох",
+      "low": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "lowPhrase": "двох"
+    },
+    {
+      "article": "168",
+      "key": [
+        168
+      ],
+      "code": 1680000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4836,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "171",
+      "key": [
+        171
+      ],
+      "code": 1710000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4881,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "171",
+      "key": [
+        171
+      ],
+      "code": 1710000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 4887,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 4,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "чотирьох"
+    },
+    {
+      "article": "171",
+      "key": [
+        171
+      ],
+      "code": 1710000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 4893,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "172",
+      "key": [
+        172
+      ],
+      "code": 1720000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4905,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": true,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох",
+      "antecedent": {
+        "measure": "correctional",
+        "kind": "maximum",
+        "high": {
+          "num": 2,
+          "den": 1
+        },
+        "unit": "year"
+      }
+    },
+    {
+      "article": "172",
+      "key": [
+        172
+      ],
+      "code": 1720000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 4911,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "173",
+      "key": [
+        173
+      ],
+      "code": 1730000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4923,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "173",
+      "key": [
+        173
+      ],
+      "code": 1730000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 4929,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "174",
+      "key": [
+        174
+      ],
+      "code": 1740000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 4941,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "175",
+      "key": [
+        175
+      ],
+      "code": 1750000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 4953,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": true,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох",
+      "antecedent": {
+        "measure": "correctional",
+        "kind": "maximum",
+        "high": {
+          "num": 2,
+          "den": 1
+        },
+        "unit": "year"
+      }
+    },
+    {
+      "article": "178",
+      "key": [
+        178
+      ],
+      "code": 1780000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 5025,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "179",
+      "key": [
+        179
+      ],
+      "code": 1790000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 5037,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "180",
+      "key": [
+        180
+      ],
+      "code": 1800000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5049,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "180",
+      "key": [
+        180
+      ],
+      "code": 1800000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 5055,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "182",
+      "key": [
+        182
+      ],
+      "code": 1820000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5082,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "182",
+      "key": [
+        182
+      ],
+      "code": 1820000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 5088,
+      "kind": "range",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "lowPhrase": "трьох"
+    },
+    {
+      "article": "183",
+      "key": [
+        183
+      ],
+      "code": 1830000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5106,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "184",
+      "key": [
+        184
+      ],
+      "code": 1840000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5124,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "184",
+      "key": [
+        184
+      ],
+      "code": 1840000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 5130,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "185",
+      "key": [
+        185
+      ],
+      "code": 1850000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5148,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "185",
+      "key": [
+        185
+      ],
+      "code": 1850000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 5154,
+      "kind": "range",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "lowPhrase": "трьох"
+    },
+    {
+      "article": "186",
+      "key": [
+        186
+      ],
+      "code": 1860000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5196,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "188-1",
+      "key": [
+        188,
+        1
+      ],
+      "code": 1880100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5265,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "190",
+      "key": [
+        190
+      ],
+      "code": 1900000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5316,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "192",
+      "key": [
+        192
+      ],
+      "code": 1920000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5388,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": true,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох",
+      "antecedent": {
+        "measure": "correctional",
+        "kind": "maximum",
+        "high": {
+          "num": 2,
+          "den": 1
+        },
+        "unit": "year"
+      }
+    },
+    {
+      "article": "193",
+      "key": [
+        193
+      ],
+      "code": 1930000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5409,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": true,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох",
+      "antecedent": {
+        "measure": "correctional",
+        "kind": "maximum",
+        "high": {
+          "num": 2,
+          "den": 1
+        },
+        "unit": "year"
+      }
+    },
+    {
+      "article": "197-1",
+      "key": [
+        197,
+        1
+      ],
+      "code": 1970100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5499,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "197-1",
+      "key": [
+        197,
+        1
+      ],
+      "code": 1970100,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 5511,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "198",
+      "key": [
+        198
+      ],
+      "code": 1980000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 5532,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "201-2",
+      "key": [
+        201,
+        2
+      ],
+      "code": 2010200,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5691,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 4,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "чотирьох"
+    },
+    {
+      "article": "205-1",
+      "key": [
+        205,
+        1
+      ],
+      "code": 2050100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5853,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "209-1",
+      "key": [
+        209,
+        1
+      ],
+      "code": 2090100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 5964,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "213",
+      "key": [
+        213
+      ],
+      "code": 2130000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6096,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "232",
+      "key": [
+        232
+      ],
+      "code": 2320000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 6408,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "239-1",
+      "key": [
+        239,
+        1
+      ],
+      "code": 2390100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6603,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "239-2",
+      "key": [
+        239,
+        2
+      ],
+      "code": 2390200,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6630,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "244",
+      "key": [
+        244
+      ],
+      "code": 2440000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 6783,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "246",
+      "key": [
+        246
+      ],
+      "code": 2460000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6813,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "247",
+      "key": [
+        247
+      ],
+      "code": 2470000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 6849,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "248",
+      "key": [
+        248
+      ],
+      "code": 2480000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6861,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "249",
+      "key": [
+        249
+      ],
+      "code": 2490000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6882,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "250",
+      "key": [
+        250
+      ],
+      "code": 2500000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 6900,
+      "kind": "range",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти",
+      "low": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "lowPhrase": "двох"
+    },
+    {
+      "article": "252",
+      "key": [
+        252
+      ],
+      "code": 2520000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6924,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "253",
+      "key": [
+        253
+      ],
+      "code": 2530000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6942,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "254",
+      "key": [
+        254
+      ],
+      "code": 2540000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 6960,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "258-2",
+      "key": [
+        258,
+        2
+      ],
+      "code": 2580200,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7227,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "263",
+      "key": [
+        263
+      ],
+      "code": 2630000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 7455,
+      "kind": "range",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти",
+      "low": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "lowPhrase": "двох"
+    },
+    {
+      "article": "268",
+      "key": [
+        268
+      ],
+      "code": 2680000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7620,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "271",
+      "key": [
+        271
+      ],
+      "code": 2710000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7725,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "272",
+      "key": [
+        272
+      ],
+      "code": 2720000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7743,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "275",
+      "key": [
+        275
+      ],
+      "code": 2750000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7791,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "279",
+      "key": [
+        279
+      ],
+      "code": 2790000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7896,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "280",
+      "key": [
+        280
+      ],
+      "code": 2800000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7920,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "281",
+      "key": [
+        281
+      ],
+      "code": 2810000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7944,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "283",
+      "key": [
+        283
+      ],
+      "code": 2830000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 7992,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "284",
+      "key": [
+        284
+      ],
+      "code": 2840000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 8010,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "285",
+      "key": [
+        285
+      ],
+      "code": 2850000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 8022,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": true,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох",
+      "antecedent": {
+        "measure": "correctional",
+        "kind": "maximum",
+        "high": {
+          "num": 2,
+          "den": 1
+        },
+        "unit": "year"
+      }
+    },
+    {
+      "article": "290",
+      "key": [
+        290
+      ],
+      "code": 2900000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 8151,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "293",
+      "key": [
+        293
+      ],
+      "code": 2930000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 8205,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "295",
+      "key": [
+        295
+      ],
+      "code": 2950000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 8235,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "296",
+      "key": [
+        296
+      ],
+      "code": 2960000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8247,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "297",
+      "key": [
+        297
+      ],
+      "code": 2970000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8277,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "298",
+      "key": [
+        298
+      ],
+      "code": 2980000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8307,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "298-1",
+      "key": [
+        298,
+        1
+      ],
+      "code": 2980100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8343,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "300",
+      "key": [
+        300
+      ],
+      "code": 3000000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8397,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "301",
+      "key": [
+        301
+      ],
+      "code": 3010000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8421,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "301-1",
+      "key": [
+        301,
+        1
+      ],
+      "code": 3010100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8454,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "302",
+      "key": [
+        302
+      ],
+      "code": 3020000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8526,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "309",
+      "key": [
+        309
+      ],
+      "code": 3090000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8715,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "310",
+      "key": [
+        310
+      ],
+      "code": 3100000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8742,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "311",
+      "key": [
+        311
+      ],
+      "code": 3110000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8760,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "312",
+      "key": [
+        312
+      ],
+      "code": 3120000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8787,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "313",
+      "key": [
+        313
+      ],
+      "code": 3130000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8811,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "319",
+      "key": [
+        319
+      ],
+      "code": 3190000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8931,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "320",
+      "key": [
+        320
+      ],
+      "code": 3200000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 8949,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 4,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "чотирьох"
+    },
+    {
+      "article": "320",
+      "key": [
+        320
+      ],
+      "code": 3200000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 8955,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 4,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "чотирьох"
+    },
+    {
+      "article": "322",
+      "key": [
+        322
+      ],
+      "code": 3220000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 9051,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "325",
+      "key": [
+        325
+      ],
+      "code": 3250000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9108,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "327",
+      "key": [
+        327
+      ],
+      "code": 3270000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9144,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "338",
+      "key": [
+        338
+      ],
+      "code": 3380000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9393,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "338",
+      "key": [
+        338
+      ],
+      "code": 3380000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 9399,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "339",
+      "key": [
+        339
+      ],
+      "code": 3390000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 9411,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "340",
+      "key": [
+        340
+      ],
+      "code": 3400000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 9423,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "342",
+      "key": [
+        342
+      ],
+      "code": 3420000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9450,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "342",
+      "key": [
+        342
+      ],
+      "code": 3420000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 9456,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 4,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "чотирьох"
+    },
+    {
+      "article": "343",
+      "key": [
+        343
+      ],
+      "code": 3430000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9474,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "343",
+      "key": [
+        343
+      ],
+      "code": 3430000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 9480,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 4,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "чотирьох"
+    },
+    {
+      "article": "344",
+      "key": [
+        344
+      ],
+      "code": 3440000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9492,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "345",
+      "key": [
+        345
+      ],
+      "code": 3450000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9510,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "345-1",
+      "key": [
+        345,
+        1
+      ],
+      "code": 3450100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9540,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "347",
+      "key": [
+        347
+      ],
+      "code": 3470000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9597,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "347-1",
+      "key": [
+        347,
+        1
+      ],
+      "code": 3470100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9615,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "350",
+      "key": [
+        350
+      ],
+      "code": 3500000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9681,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "351",
+      "key": [
+        351
+      ],
+      "code": 3510000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9705,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "351",
+      "key": [
+        351
+      ],
+      "code": 3510000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 9711,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "351-1",
+      "key": [
+        351,
+        1
+      ],
+      "code": 3510100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9726,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "351-2",
+      "key": [
+        351,
+        2
+      ],
+      "code": 3510200,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9738,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "352",
+      "key": [
+        352
+      ],
+      "code": 3520000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9750,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 4,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "чотирьох"
+    },
+    {
+      "article": "353",
+      "key": [
+        353
+      ],
+      "code": 3530000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9768,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "355",
+      "key": [
+        355
+      ],
+      "code": 3550000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9834,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "356",
+      "key": [
+        356
+      ],
+      "code": 3560000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 9858,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "357",
+      "key": [
+        357
+      ],
+      "code": 3570000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9870,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "357",
+      "key": [
+        357
+      ],
+      "code": 3570000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 2,
+      "line": 9882,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "358",
+      "key": [
+        358
+      ],
+      "code": 3580000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9894,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "358",
+      "key": [
+        358
+      ],
+      "code": 3580000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 9900,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "358",
+      "key": [
+        358
+      ],
+      "code": 3580000,
+      "headingOrdinal": 1,
+      "part": 4,
+      "index": 3,
+      "line": 9912,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "360",
+      "key": [
+        360
+      ],
+      "code": 3600000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9951,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "361",
+      "key": [
+        361
+      ],
+      "code": 3610000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 9990,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "363",
+      "key": [
+        363
+      ],
+      "code": 3630000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 10101,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "364",
+      "key": [
+        364
+      ],
+      "code": 3640000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10137,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "364-1",
+      "key": [
+        364,
+        1
+      ],
+      "code": 3640100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10173,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "368",
+      "key": [
+        368
+      ],
+      "code": 3680000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10347,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "368-3",
+      "key": [
+        368,
+        3
+      ],
+      "code": 3680300,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 10413,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "368-4",
+      "key": [
+        368,
+        4
+      ],
+      "code": 3680400,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 1,
+      "line": 10449,
+      "kind": "range",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти",
+      "low": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "lowPhrase": "двох"
+    },
+    {
+      "article": "371",
+      "key": [
+        371
+      ],
+      "code": 3710000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10611,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "374",
+      "key": [
+        374
+      ],
+      "code": 3740000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10668,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "376",
+      "key": [
+        376
+      ],
+      "code": 3760000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10689,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "376",
+      "key": [
+        376
+      ],
+      "code": 3760000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 10695,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "377",
+      "key": [
+        377
+      ],
+      "code": 3770000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10734,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "378",
+      "key": [
+        378
+      ],
+      "code": 3780000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10758,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "381",
+      "key": [
+        381
+      ],
+      "code": 3810000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10800,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "381",
+      "key": [
+        381
+      ],
+      "code": 3810000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 10806,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти"
+    },
+    {
+      "article": "383",
+      "key": [
+        383
+      ],
+      "code": 3830000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10851,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "384",
+      "key": [
+        384
+      ],
+      "code": 3840000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10869,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "385",
+      "key": [
+        385
+      ],
+      "code": 3850000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10890,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "386",
+      "key": [
+        386
+      ],
+      "code": 3860000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 10905,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "387",
+      "key": [
+        387
+      ],
+      "code": 3870000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10917,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "387",
+      "key": [
+        387
+      ],
+      "code": 3870000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 10923,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "387",
+      "key": [
+        387
+      ],
+      "code": 3870000,
+      "headingOrdinal": 1,
+      "part": 3,
+      "index": 3,
+      "line": 10929,
+      "kind": "range",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 5,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "п'яти",
+      "low": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "lowPhrase": "трьох"
+    },
+    {
+      "article": "389",
+      "key": [
+        389
+      ],
+      "code": 3890000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10959,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "389",
+      "key": [
+        389
+      ],
+      "code": 3890000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 10965,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "389-1",
+      "key": [
+        389,
+        1
+      ],
+      "code": 3890100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 10983,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "390-1",
+      "key": [
+        390,
+        1
+      ],
+      "code": 3900100,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 11037,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "394",
+      "key": [
+        394
+      ],
+      "code": 3940000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 11088,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "396",
+      "key": [
+        396
+      ],
+      "code": 3960000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 11112,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "397",
+      "key": [
+        397
+      ],
+      "code": 3970000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 11127,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "397",
+      "key": [
+        397
+      ],
+      "code": 3970000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 11133,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "398",
+      "key": [
+        398
+      ],
+      "code": 3980000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 11145,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "399",
+      "key": [
+        399
+      ],
+      "code": 3990000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 11169,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "400-1",
+      "key": [
+        400,
+        1
+      ],
+      "code": 4000100,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 11202,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "400-1",
+      "key": [
+        400,
+        1
+      ],
+      "code": 4000100,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 2,
+      "line": 11208,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "435",
+      "key": [
+        435
+      ],
+      "code": 4350000,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 12006,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    },
+    {
+      "article": "436",
+      "key": [
+        436
+      ],
+      "code": 4360000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 12048,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "436-2",
+      "key": [
+        436,
+        2
+      ],
+      "code": 4360200,
+      "headingOrdinal": 1,
+      "part": 1,
+      "index": 1,
+      "line": 12078,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "444",
+      "key": [
+        444
+      ],
+      "code": 4440000,
+      "headingOrdinal": 1,
+      "part": 2,
+      "index": 1,
+      "line": 12282,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 3,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "трьох"
+    },
+    {
+      "article": "445",
+      "key": [
+        445
+      ],
+      "code": 4450000,
+      "headingOrdinal": 1,
+      "part": null,
+      "index": 1,
+      "line": 12294,
+      "kind": "maximum",
+      "role": "sanction",
+      "sameTerm": false,
+      "excluded": false,
+      "high": {
+        "num": 2,
+        "den": 1,
+        "unit": "year"
+      },
+      "highPhrase": "двох"
+    }
+  ],
+  "counts": {
+    "range": 10,
+    "maximum": 162,
+    "sameTerm": 5,
+    "sameRange": 0,
+    "sameMaximum": 5,
+    "rule": 2,
+    "sanction": 170
+  }
+}
